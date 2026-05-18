@@ -1,0 +1,10 @@
+{
+  "name": "면목 스마트 근태 관리 시스템",
+  "description": "면목종합사회복지관의 투명한 근태 및 보안 관리를 위한 지능형 시스템입니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
